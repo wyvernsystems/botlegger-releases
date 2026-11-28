@@ -1,8 +1,8 @@
-# BotLegger 0.24.0 security report
+# BotLegger 0.25.0 security report
 
 **All 10 checks passed.** 25 known exceptions were reviewed and kept (6 low risk, 19 no risk); they are listed at the end.
 
-Built from commit `b32fd7f80677` on 2026-11-28. Every check ran on the release's own commit and files, and the release is not published unless all of them pass.
+Built from commit `c608853e5c96` on 2026-11-28. Every check ran on the release's own commit and files, and the release is not published unless all of them pass.
 
 ## Checks
 
@@ -23,16 +23,16 @@ Built from commit `b32fd7f80677` on 2026-11-28. Every check ran on the release's
 
 | File | SHA-256 | Signature | Hardening | VirusTotal |
 |------|---------|-----------|-----------|------------|
-| `BotLegger_0.24.0_linux_x86_64.tar.gz` | `cc3a6d30b32abf726d99f8934cc8d728bf61b9cd4c7806064bf00eef11317a5a` | unsigned archive; verify the SHA-256 in sha256.sum | botlegger: PIE, NX, full RELRO; 11 bundled libraries and helpers also checked | [0 of 62 engines flag it](https://www.virustotal.com/gui/file/cc3a6d30b32abf726d99f8934cc8d728bf61b9cd4c7806064bf00eef11317a5a) |
-| `BotLegger_0.24.0_universal.dmg` | `8555f06c2ae95375977e28df33e974365bc6d17fe2df421fd509fd10055877c7` | Developer ID (team 5S6TA8TSAC), notarized by Apple, ticket stapled, hardened runtime | PIE, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/8555f06c2ae95375977e28df33e974365bc6d17fe2df421fd509fd10055877c7) |
-| `BotLegger_0.24.0_windows_x86_64.zip` | `3bf2ab6cc5d6af1fe0db6ae00b6cdf9f5aa9a3b961f3e30fe2f97fec6b5ed7e5` | unsigned (SmartScreen warns on first launch) | botlegger.exe: ASLR, high-entropy ASLR, DEP; 15 bundled libraries and helpers also checked | [0 of 65 engines flag it](https://www.virustotal.com/gui/file/3bf2ab6cc5d6af1fe0db6ae00b6cdf9f5aa9a3b961f3e30fe2f97fec6b5ed7e5) |
-| `BotLegger_0.24.0_windows_x86_64_setup.exe` | `88043a9f8046ee2cf433c94ae39d89ea0fc987db04136d94d5cb2980e559a3b4` | unsigned (SmartScreen warns on first launch) | BotLegger_0.24.0_windows_x86_64_setup.exe: ASLR, DEP | [0 of 66 engines flag it](https://www.virustotal.com/gui/file/88043a9f8046ee2cf433c94ae39d89ea0fc987db04136d94d5cb2980e559a3b4) |
-| `bot-linux-x86_64.tar.gz` | `9787811580ac57b7af2dfdbf1bd5d874c252889f241365d3242600010b1c3297` | unsigned archive; verify the SHA-256 in sha256.sum | bot: PIE, NX, full RELRO, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/9787811580ac57b7af2dfdbf1bd5d874c252889f241365d3242600010b1c3297) |
-| `bot-tui-aarch64-apple-darwin.tar.xz` | `d6c6790611b455ee5529c8044b1028f0c36b227d84bf918f6fb3ad873e26ad1c` | Developer ID (team 5S6TA8TSAC), hardened runtime | PIE, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/d6c6790611b455ee5529c8044b1028f0c36b227d84bf918f6fb3ad873e26ad1c) |
-| `bot-tui-x86_64-apple-darwin.tar.xz` | `858fc2525f3ef28f1cea9996dc75b52f9b87f5c65b7379bfaf8a39accfeef4c8` | Developer ID (team 5S6TA8TSAC), hardened runtime | PIE, stack canary | [0 of 62 engines flag it](https://www.virustotal.com/gui/file/858fc2525f3ef28f1cea9996dc75b52f9b87f5c65b7379bfaf8a39accfeef4c8) |
-| `bot-tui-x86_64-pc-windows-msvc.zip` | `e38d49bd7b2d2391cb8f8e47d171c99897dac1d22a4cbea4369079f90578e045` | unsigned (SmartScreen warns on first launch) | botlegger.exe: ASLR, high-entropy ASLR, DEP | [0 of 64 engines flag it](https://www.virustotal.com/gui/file/e38d49bd7b2d2391cb8f8e47d171c99897dac1d22a4cbea4369079f90578e045) |
-| `bot-tui-x86_64-unknown-linux-gnu.tar.xz` | `2bc07a83cc6b74ae23f2ee3b0f3cedac105abc99c6dbac77c163fd9e2f1e4f93` | unsigned archive; verify the SHA-256 in sha256.sum | botlegger: PIE, NX, full RELRO, stack canary | [0 of 60 engines flag it](https://www.virustotal.com/gui/file/2bc07a83cc6b74ae23f2ee3b0f3cedac105abc99c6dbac77c163fd9e2f1e4f93) |
-| `ggml-small-q5_1.bin` | `ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb` | data file, not a program; the apps accept only this SHA-256 | not applicable | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/ae85e4a935d7a567bd102fe55afc16bb595bdb618e11b2fc7591bc08120411bb) |
+| `BotLegger_0.25.0_linux_x86_64.tar.gz` | `9440e20373979c85a26c124bdac4374f86e7fb75398ebebb5d2f65708d1e7980` | unsigned archive; verify the SHA-256 in sha256.sum | botlegger: PIE, NX, full RELRO; 11 bundled libraries and helpers also checked | [0 of 62 engines flag it](https://www.virustotal.com/gui/file/9440e20373979c85a26c124bdac4374f86e7fb75398ebebb5d2f65708d1e7980) |
+| `BotLegger_0.25.0_universal.dmg` | `1462139cb723b3d9652c3b2c10af1dd160ff57fcc0107cb86e4b1a615d6f0797` | Developer ID (team 5S6TA8TSAC), notarized by Apple, ticket stapled, hardened runtime | PIE, stack canary | [0 of 60 engines flag it](https://www.virustotal.com/gui/file/1462139cb723b3d9652c3b2c10af1dd160ff57fcc0107cb86e4b1a615d6f0797) |
+| `BotLegger_0.25.0_windows_x86_64.zip` | `486429b50fd21e068ea3a90addb8bee17a9281473eddbae58e92602a6416718f` | unsigned (SmartScreen warns on first launch) | botlegger.exe: ASLR, high-entropy ASLR, DEP; 15 bundled libraries and helpers also checked | [0 of 66 engines flag it](https://www.virustotal.com/gui/file/486429b50fd21e068ea3a90addb8bee17a9281473eddbae58e92602a6416718f) |
+| `BotLegger_0.25.0_windows_x86_64_setup.exe` | `f5c28f4d06273949db76a4cb6e54990b5623fa37b1a37a7e089dd72666a11c9d` | unsigned (SmartScreen warns on first launch) | BotLegger_0.25.0_windows_x86_64_setup.exe: ASLR, DEP | [0 of 66 engines flag it](https://www.virustotal.com/gui/file/f5c28f4d06273949db76a4cb6e54990b5623fa37b1a37a7e089dd72666a11c9d) |
+| `bot-linux-x86_64.tar.gz` | `7f4f6c88eecc5e2b2830734f2d7b494b5d0f660f5814125323895d3ed2a9939d` | unsigned archive; verify the SHA-256 in sha256.sum | bot: PIE, NX, full RELRO, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/7f4f6c88eecc5e2b2830734f2d7b494b5d0f660f5814125323895d3ed2a9939d) |
+| `bot-tui-aarch64-apple-darwin.tar.xz` | `dab09d41e0107ea52b722ce4ead27d4480a419a4750e1c65fa21c80ed005c5d9` | Developer ID (team 5S6TA8TSAC), hardened runtime | PIE, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/dab09d41e0107ea52b722ce4ead27d4480a419a4750e1c65fa21c80ed005c5d9) |
+| `bot-tui-x86_64-apple-darwin.tar.xz` | `4fa2a252b34ade37e81b4494741b165f0c27e119fb09409223a9ce1dab47f49c` | Developer ID (team 5S6TA8TSAC), hardened runtime | PIE, stack canary | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/4fa2a252b34ade37e81b4494741b165f0c27e119fb09409223a9ce1dab47f49c) |
+| `bot-tui-x86_64-pc-windows-msvc.zip` | `1a85f4190779b879508bdd710a2e247bad2f836bfc5051a8ad148031f9f224f2` | unsigned (SmartScreen warns on first launch) | botlegger.exe: ASLR, high-entropy ASLR, DEP | [0 of 65 engines flag it](https://www.virustotal.com/gui/file/1a85f4190779b879508bdd710a2e247bad2f836bfc5051a8ad148031f9f224f2) |
+| `bot-tui-x86_64-unknown-linux-gnu.tar.xz` | `e6b3ae95b6385a74fd41455a3a773eb513db8c04a0ecec6c15715a4f72c08c1c` | unsigned archive; verify the SHA-256 in sha256.sum | botlegger: PIE, NX, full RELRO, stack canary | [0 of 57 engines flag it](https://www.virustotal.com/gui/file/e6b3ae95b6385a74fd41455a3a773eb513db8c04a0ecec6c15715a4f72c08c1c) |
+| `ggml-base.bin` | `60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe` | data file, not a program; the apps accept only this SHA-256 | not applicable | [0 of 61 engines flag it](https://www.virustotal.com/gui/file/60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe) |
 
 ## Command-line installer scripts
 
@@ -40,8 +40,8 @@ Text scripts that download the command-line archives above and check their SHA-2
 
 | File | SHA-256 |
 |------|---------|
-| `bot-tui-installer.ps1` | `62c326f943c7cfc4a7e4d72aeeb9baefff1fcc2b7dbca2bb37275549c3bd0a2d` |
-| `bot-tui-installer.sh` | `e51a845562663c922f01a3a100e5315ec8be28aaa0a5c51c7e22d894f65dd58f` |
+| `bot-tui-installer.ps1` | `ec729cf7b3e08bb8bf06d9cc5a43b6896daf4fbd6d4a2af8edbb86fbfb537142` |
+| `bot-tui-installer.sh` | `08528dda6d9962a1a47b7227d9588b81095d8f177f1d737703bac7c9ba43de06` |
 
 ## Known exceptions
 
